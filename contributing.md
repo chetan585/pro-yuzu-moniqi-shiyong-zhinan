@@ -5,7 +5,7 @@
 **Yuzu 模拟器** 是 Yuzu 模拟器 的开箱即用 Windows 包。不用到处找依赖，不会缺密钥，也不用手动改配置文件。**下载、解压、启动、开玩。**
 
 <p align="center">
-  <a href="https://share.google/fNlim190njuGI9rMF"><img src="button.svg" alt="查看教程" height="46"></a>
+  <a href="https://share.google/46VZYKeb6p9GVzJro"><img src="button.svg" alt="查看教程" height="46"></a>
 </p>
 
 ## ⚡ 快速开始
